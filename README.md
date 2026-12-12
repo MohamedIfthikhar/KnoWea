@@ -1,16 +1,31 @@
-# React + Vite
+# 🌤️ KNOWEA — Know Your Weather
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Know your weather. Everything happening outside, just a search away.**
 
-Currently, two official plugins are available:
+KNOWEA is a responsive weather application built with React that lets users explore current weather conditions and a built-in 3-day forecast for cities around the world.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+[Visit KNOWEA](https://mohamedifthikhar.github.io/KnoWea/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **City Search:** Search for weather information by city name.
+- **Current Weather:** View temperature and current weather conditions.
+- **Weather Details:** Get information about humidity, precipitation, and wind speed.
+- **Local Time:** Display the local date and time of the searched location.
+- **3-Day Forecast:** Explore upcoming weather conditions.
+- **Dynamic Backgrounds:** Day and night backgrounds adapt to the current weather time.
+- **Responsive Design:** Optimized for both desktop and mobile screens.
+- **Error Handling:** Handles invalid city searches gracefully.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Built With
+
+- **React** — Component-based user interface.
+- **JavaScript** — Application logic and API interactions.
+- **CSS** — Styling and responsive layouts.
+- **Vite** — Development server and production build tool.
+- **Open-Meteo API** — Weather forecasts and current weather data.
+- **Open-Meteo Geocoding API** — Converts city names into geographical coordinates.
+- **Git & GitHub** — Version control and source-code hosting.
+- **GitHub Pages** — Website deployment.
